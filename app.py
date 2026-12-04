@@ -20,7 +20,7 @@ from keras.utils import to_categorical
 
 from core.market_env_v0 import MarketEnvironmentV0
 from core.utils import *
-from misc.networks import get_session
+from utils.networks import get_session
 
 import datetime  # For datetime objects
 import os.path  # To manage paths
