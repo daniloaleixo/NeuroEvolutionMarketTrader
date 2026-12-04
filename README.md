@@ -16,6 +16,7 @@ Its inputs are price action, technical indicators and the signal of a pretrained
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Status](https://img.shields.io/badge/status-research-8A2BE2?style=for-the-badge)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge)](LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/daniloaleixo)
 
 <br/>
 
@@ -275,9 +276,12 @@ timeline
 
 <div align="center">
 
-### 💜 If you like this project, you can support it
+### ☕ Support the project
 
-<a href="https://apoia.se/daniloaleixo-bovespa" target="_blank"><img src="https://i.imgur.com/mFoBjIN.png" alt="Support on Apoia.se" height="51"/></a>
+This project is free and open source, and it will stay that way.<br/>
+If it taught you something or saved you some time, a coffee keeps the experiments going.
+
+<a href="https://buymeacoffee.com/daniloaleixo" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"/></a>
 
 <sub>Released under the <a href="LICENSE">MIT License</a></sub><br/>
 <sub>Built with 🧬 evolution and ☕ by <a href="https://github.com/daniloaleixo">@daniloaleixo</a></sub>
