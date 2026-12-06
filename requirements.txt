@@ -1,0 +1,24 @@
+# Python 3.7 only: TensorFlow 1.15 has no wheels for newer Pythons.
+#
+# TA-Lib needs the TA-Lib C library (0.4.0) installed first, see
+# https://ta-lib.org or the RUN lines in docker/Dockerfile.
+
+# Deep learning (pinned to the versions the saved models were built with)
+tensorflow==1.15.5
+keras==2.2.4
+keras-metrics==1.1.0
+h5py<3.0            # Keras 2.2.4 cannot load .h5 models with h5py 3.x
+
+# Data and numerics
+numpy>=1.16,<1.19   # range required by TensorFlow 1.15
+pandas>=1.0,<1.4
+
+# Trading
+TA-Lib==0.4.19
+gym>=0.17,<0.22
+backtrader==1.9.76.123
+
+# API, plotting, utilities
+Flask>=1.1,<2.3
+matplotlib>=3.1,<3.6
+tqdm

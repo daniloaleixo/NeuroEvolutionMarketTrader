@@ -44,7 +44,6 @@ WORKDIR /app
 ADD ./cnn_prediction /app/cnn_prediction
 ADD ./core /app/core
 ADD ./GA /app/GA
-ADD ./misc /app/misc
 ADD ./saved_models /app/saved_models
 ADD ./utils /app/utils
 ADD ./config* /app/
